@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MVTC Pro Pitch Deck</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .mvtc-green { color: #2E7D32; }
+        .bg-mvtc-green { background-color: #2E7D32; }
+        .border-mvtc-green { border-color: #2E7D32; }
+        
+        .whatsapp-bg { background-color: #efeae2; }
+        .whatsapp-teal { background-color: #075E54; }
+        .whatsapp-green { background-color: #25D366; }
+
+        /* Custom scrollbar for the phone mockup */
+        .phone-content::-webkit-scrollbar {
+            width: 4px;
+        }
+        .phone-content::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-lg bg-mvtc-green flex items-center justify-center text-white font-bold text-xl">M</div>
+                    <span class="font-bold text-xl tracking-tight text-gray-900">MVTC Pro</span>
+                </div>
+                <a href="#solution" class="text-sm font-semibold mvtc-green hover:text-green-800 transition-colors">View Prototype</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <section class="relative pt-20 pb-32 overflow-hidden bg-white">
+        <div class="absolute inset-0 bg-green-50 transform -skew-y-6 origin-top-left -z-10"></div>
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-green-100 mvtc-green text-sm font-bold tracking-wide mb-6">
+                ODC DESIGN THINKING • GROUP D
+            </span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 tracking-tight leading-tight mb-6 max-w-4xl mx-auto">
+                Connecting Liberia's Best Technicians to the <span class="mvtc-green">Market.</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+                A digital bridge transforming "Abandoned Technicians" into Verified Professionals using tools they already have.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#solution" class="px-8 py-4 bg-mvtc-green hover:bg-green-800 text-white rounded-full font-bold text-lg shadow-lg shadow-green-900/20 transition-all flex items-center justify-center gap-2 group">
+                    See the Prototype
+                    <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. The Problem Section -->
+    <section class="py-24 bg-gray-50 border-t border-gray-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">The Realities of the Market</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Our research revealed three critical barriers preventing skilled MVTC graduates from earning a consistent income.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-red-50 text-red-600 rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="user-x" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">The Abandoned Technician</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        After graduation, technicians are left without a bridge to the formal market. They possess the skills but lack a professional network, forcing them into unrelated "survival jobs."
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-orange-50 text-orange-600 rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="refresh-ccw" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">The Experience Catch-22</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Customers demand proof of past work before hiring. New graduates cannot get work without experience, and they cannot get experience without work.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-yellow-50 text-yellow-600 rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="shield-alert" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">The Trust Gap</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        In Monrovia, homeowners hesitate to hire unverified street technicians. Without an official credential, graduates are not trusted inside homes or businesses.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. The Solution / Prototype Section -->
+    <section id="solution" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Left Side: Text -->
+                <div>
+                    <h2 class="text-sm font-bold tracking-widest mvtc-green uppercase mb-3">The Solution</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6 leading-tight">
+                        A Digital Storefront built on WhatsApp Business.
+                    </h3>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        We leverage platforms Monrovians already use daily. We transform a standard WhatsApp into a professional, trusted digital portfolio with an official MVTC verification.
+                    </p>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-green-100 flex items-center justify-center mvtc-green mt-1">
+                                <i data-lucide="shield-check" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-900">The "MVTC Verified" Badge</h4>
+                                <p class="text-gray-600 mt-1">Solves the Trust Gap instantly. Customers see official certification right on the profile.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-green-100 flex items-center justify-center mvtc-green mt-1">
+                                <i data-lucide="briefcase" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-900">Digital Project Catalog</h4>
+                                <p class="text-gray-600 mt-1">Solves the Catch-22. Graduates upload photos of completed projects as visual proof of competency.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Right Side: Phone Prototype -->
+                <div class="relative mx-auto w-full max-w-[320px]">
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-green-100 rounded-full filter blur-3xl opacity-70"></div>
+                    
+                    <div class="relative bg-white border-[12px] border-gray-900 rounded-[3rem] h-[620px] shadow-2xl overflow-hidden flex flex-col">
+                        <div class="absolute top-0 inset-x-0 h-6 bg-gray-900 rounded-b-3xl w-40 mx-auto z-20"></div>
+                        
+                        <div class="flex-1 overflow-y-auto whatsapp-bg phone-content pb-6">
+                            <div class="whatsapp-teal pt-10 pb-4 px-4 text-white">
+                                <div class="flex items-center gap-3">
+                                    <div class="relative">
+                                        <div class="w-12 h-12 bg-gray-300 rounded-full border-2 border-white overflow-hidden flex items-center justify-center">
+                                            <i data-lucide="user" class="w-8 h-8 text-gray-500"></i>
+                                        </div>
+                                        <div class="absolute -bottom-1 -right-1 bg-white rounded-full p-[1px]">
+                                            <i data-lucide="check-circle" class="w-4 h-4 mvtc-green fill-current"></i>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-md leading-tight">Rebecca B. Weah</h3>
+                                        <p class="text-[10px] text-green-100 opacity-90 uppercase">MVTC Certified Plumber</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-white mt-3 mx-3 p-4 rounded-xl shadow-sm">
+                                <h4 class="text-[10px] font-bold text-gray-500 uppercase mb-1">About</h4>
+                                <p class="text-xs text-gray-800 font-semibold italic">"Fixing Liberia one pipe at a time."</p>
+                                <button class="w-full mt-3 whatsapp-green text-white py-2 rounded-lg font-bold text-xs flex items-center justify-center gap-2">
+                                    <i data-lucide="message-square" class="w-3 h-3"></i> Chat for Quote
+                                </button>
+                            </div>
+
+                            <div class="bg-white mt-3 mx-3 p-4 rounded-xl shadow-sm">
+                                <h4 class="text-[10px] font-bold text-gray-800 uppercase mb-2">My Work Portfolio</h4>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <div class="h-20 bg-gray-100 rounded-lg flex items-center justify-center border border-gray-200">
+                                        <i data-lucide="droplets" class="w-6 h-6 text-blue-400 opacity-40"></i>
+                                    </div>
+                                    <div class="h-20 bg-gray-100 rounded-lg flex items-center justify-center border border-gray-200">
+                                        <i data-lucide="wrench" class="w-6 h-6 text-gray-400 opacity-40"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. User Flow Roadmap -->
+    <section class="py-24 bg-gray-50 border-t border-gray-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">The User Journey</h2>
+            </div>
+            <div class="grid md:grid-cols-5 gap-6 text-center">
+                <div class="p-4 bg-white rounded-xl shadow-sm">
+                    <div class="w-10 h-10 bg-mvtc-green text-white rounded-full flex items-center justify-center mx-auto mb-3 font-bold">1</div>
+                    <h5 class="font-bold text-sm mb-1">Training</h5>
+                    <p class="text-xs text-gray-500">Digital skills workshop</p>
+                </div>
+                <div class="p-4 bg-white rounded-xl shadow-sm">
+                    <div class="w-10 h-10 bg-mvtc-green text-white rounded-full flex items-center justify-center mx-auto mb-3 font-bold">2</div>
+                    <h5 class="font-bold text-sm mb-1">Verification</h5>
+                    <p class="text-xs text-gray-500">Badge issuance</p>
+                </div>
+                <div class="p-4 bg-white rounded-xl shadow-sm">
+                    <div class="w-10 h-10 bg-mvtc-green text-white rounded-full flex items-center justify-center mx-auto mb-3 font-bold">3</div>
+                    <h5 class="font-bold text-sm mb-1">Profile Setup</h5>
+                    <p class="text-xs text-gray-500">WhatsApp Business</p>
+                </div>
+                <div class="p-4 bg-white rounded-xl shadow-sm">
+                    <div class="w-10 h-10 bg-mvtc-green text-white rounded-full flex items-center justify-center mx-auto mb-3 font-bold">4</div>
+                    <h5 class="font-bold text-sm mb-1">Marketing</h5>
+                    <p class="text-xs text-gray-500">FB Group sharing</p>
+                </div>
+                <div class="p-4 bg-mvtc-green text-white rounded-xl shadow-md">
+                    <div class="w-10 h-10 bg-white mvtc-green rounded-full flex items-center justify-center mx-auto mb-3 font-bold">5</div>
+                    <h5 class="font-bold text-sm mb-1">Hired</h5>
+                    <p class="text-xs text-green-100">Consistent income</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Impact & Conclusion -->
+    <section class="py-24 bg-mvtc-green text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-5xl font-extrabold mb-6">Zero Barriers. Total Impact.</h2>
+            <p class="text-xl text-green-100 mb-10 leading-relaxed font-light">
+                Our solution requires no new apps and has a <strong class="text-white">$0 barrier to entry</strong>. We give graduates back their dignity and a way to prove their worth.
+            </p>
+            <p class="text-sm font-bold text-green-200">— Group D (Rebecca B. Weah & Johnson B. Cole)</p>
+            <button class="mt-8 px-10 py-5 bg-white mvtc-green hover:bg-gray-100 rounded-full font-extrabold text-xl shadow-2xl transition-all">
+                Hire a Graduate Today
+            </button>
+        </div>
+    </section>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
